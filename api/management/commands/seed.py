@@ -13,7 +13,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **kwargs):
 
-        playlist_id = "10423097922" # тут можна поставити будь-який інший айді
+        playlist_id = "8262372262" # тут можна поставити будь-який інший айді
         url = f"https://api.deezer.com/playlist/{playlist_id}" # дізер надає зручне апі
 
         response = requests.get(url)
