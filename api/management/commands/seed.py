@@ -1,4 +1,4 @@
-# https://api.deezer.com/playlist/10423097922
+# https://www.deezer.com/en/playlist/8262372262
 
 # заповнення запускаємо командою python manage.py seed
 
